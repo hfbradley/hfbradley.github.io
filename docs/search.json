@@ -1,0 +1,21 @@
+{
+  "articles": [
+    {
+      "path": "about.html",
+      "title": "About this site",
+      "description": "Some additional details about the website",
+      "author": [],
+      "contents": "\n\n\n\n",
+      "last_modified": "2026-12-09T03:11:53+00:00"
+    },
+    {
+      "path": "index.html",
+      "title": "Harmony Bradley",
+      "description": "Welcome to the website. I hope you enjoy it!\n",
+      "author": [],
+      "contents": "\nWelcome\nHi! My name is Harmony Bradley. I am a student at Santa Barbara City College.\nI am interested in Psychology, Sociology, and Criminology.\nA question I care about\nOne topic that matters to me is how work life balance affects people’s mental health, especially students who are balancing school, work, and personal responsibilities. I think it is important to understand how working as a student can contribute to stress and mental strain because it is such a big part of everyday life.\nSomething I have learned with data\nOne thing I learned in PSY 150 is how to use data to identify relationships between different variables. For example, I learned how to interpret descriptive statistics, scatterplots, and correlations to understand patterns in data. I also learned that correlation does not necessarily mean causation, which is important when making conclusions about research.\n\n\n\n\n\n\n",
+      "last_modified": "2026-12-09T03:11:53+00:00"
+    }
+  ],
+  "collections": []
+}

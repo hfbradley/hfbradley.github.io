@@ -1,0 +1,42 @@
+---
+title: "Harmony Bradley"
+description: |
+  Welcome to the website. I hope you enjoy it!
+site: distill::distill_website
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+
+# Learn more about creating websites with Distill at:
+# https://rstudio.github.io/distill/website.html
+
+# Learn more about publishing to GitHub Pages at:
+# https://rstudio.github.io/distill/publish_website.html#github-pages
+
+```
+
+Welcome
+
+Hi! My name is Harmony Bradley. I am a student at Santa Barbara City College.
+I am interested in Psychology, Sociology, and Criminology.
+
+## A question I care about
+
+One topic that matters to me is how work life balance affects people's mental health, especially students who are balancing school, work, and personal responsibilities. I think it is important to understand how working as a student can contribute to stress and mental strain because it is such a big part of everyday life.
+
+## Something I have learned with data
+
+One thing I learned in PSY 150 is how to use data to identify relationships between different variables. For example, I learned how to interpret descriptive statistics, scatterplots, and correlations to understand patterns in data. I also learned that correlation does not necessarily mean causation, which is important when making conclusions about research.
+
+```{r, echo=FALSE}
+
+hist(
+  mtcars$mpg,
+  main = "Miles per gallon in the mtcars data",
+  xlab = "Miles per gallon",
+  col = "#7FC8C2",
+  border = "white"
+)
+```
+
